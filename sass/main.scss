@@ -1,0 +1,176 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-image: url(/images/ChatGPT\ Image\ 2\ апр.\ 2026\ г.\,\ 22_57_13.png);
+  background-repeat: no-repeat;
+  background-size: 550px;
+  background-position: center;
+}
+
+.container {
+  margin: 0 auto;
+  padding: 0 20px;
+  max-width: 1440px;
+}
+
+form {
+  width: 340px;
+  background-color: rgba(51, 50, 50, 0.445);
+  color: white;
+  margin-top: 100px;
+  display: flex;
+  flex-direction: column;
+  padding: 0 15px;
+  padding-top: 50px;
+  gap: 30px;
+  text-align: center;
+  height: 450px;
+  border-radius: 40px;
+  box-shadow: 17px 28px 32px -9px rgb(255, 149, 0);
+}
+
+input {
+  height: 50px;
+  border: none;
+  border-radius: 20px;
+  border: 2px solid gray;
+}
+
+button {
+  height: 50px;
+  width: 180px;
+  border-radius: 30px;
+  background: linear-gradient(to right, #ff8800, rgb(171, 128, 65));
+  color: white;
+  text-align: center;
+  margin-left: 55px;
+  border: none;
+  width: 200px;
+  font-size: 17px;
+  font-weight: 600;
+  margin-top: 30px;
+  font-family: sans-serif;
+  box-shadow: 17px 28px 32px -9px rgb(255, 149, 0);
+}
+
+.input-box {
+  position: relative;
+  width: 100%;
+}
+
+.input-box input {
+  width: 100%;
+  height: 50px;
+  border-radius: 20px;
+  border: 2px solid gray;
+  padding: 0 15px;
+  font-size: 16px;
+  outline: none;
+}
+
+.input-box label {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: rgb(49, 49, 49);
+  background: transparent;
+  pointer-events: none;
+
+  transition: all 1s ease;
+}
+
+.input-box input:focus + label,
+.input-box input:valid + label {
+  top: -10px;
+  font-size: 20px;
+  color: white;
+  padding: 0 5px;
+  margin-top: -5px;
+}
+
+@media only screen and (min-width: 1440px) {
+  body {
+    background-image: url(/images/ChatGPT\ Image\ 2\ апр.\ 2026\ г.\,\ 22_51_21.png);
+    background-size: cover;
+  }
+  form {
+    width: 400px;
+    background-color: rgba(51, 50, 50, 0.445);
+    color: white;
+    margin-top: 150px;
+    display: flex;
+    flex-direction: column;
+    margin-left: 470px;
+    padding: 0 15px;
+    padding-top: 50px;
+    gap: 30px;
+    text-align: center;
+    height: 450px;
+    border-radius: 40px;
+    box-shadow: 17px 28px 32px -9px rgb(255, 149, 0);
+  }
+
+  input {
+    height: 50px;
+    border: none;
+    border-radius: 20px;
+    border: 2px solid gray;
+  }
+
+  button {
+    height: 50px;
+    width: 180px;
+    border-radius: 30px;
+    background: linear-gradient(to right, #ff8800, rgb(171, 128, 65));
+    color: white;
+    text-align: center;
+    margin-left: 85px;
+    border: none;
+    width: 200px;
+    font-size: 17px;
+    font-weight: 600;
+    font-family: sans-serif;
+    margin-top: 30px;
+    box-shadow: 17px 28px 32px -9px rgb(255, 149, 0);
+  }
+
+  .input-box {
+    position: relative;
+    width: 100%;
+  }
+
+  .input-box input {
+    width: 100%;
+    height: 50px;
+    border-radius: 20px;
+    border: 2px solid gray;
+    padding: 0 15px;
+    font-size: 16px;
+    outline: none;
+  }
+
+  .input-box label {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgb(49, 49, 49);
+    background: transparent;
+    pointer-events: none;
+
+    transition: all 1s ease;
+  }
+
+  .input-box input:focus + label,
+  .input-box input:valid + label {
+    top: -10px;
+    font-size: 20px;
+    color: white;
+    padding: 0 5px;
+    margin-top: -5px;
+  }
+}
